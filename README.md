@@ -1,0 +1,3 @@
+This is an Obsidian Vault containing a template for writers. It uses several community plugins, as well as structures I use in my own writing vault. Feel free to take it and use it for your own personal writing endeavors, but would appreciate credit if applicable. There is a guide within the vault. If anything needs clarification or fixing, please let me know. I am new to github and any sharing, so bear with me!
+
+You should be able to download this github and place it into the folder where you want your vaults. Then when you go into Obsidian, click on your vaults at the bottom > Manage Vaults > Open Folder as Vault.
