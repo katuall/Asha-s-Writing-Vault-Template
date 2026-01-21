@@ -1,0 +1,43 @@
+.longform {
+  --default-font: Baskerville;
+}
+
+.longform .CodeMirror {
+  max-width: 600px !important;
+}
+
+.longform .markdown-source-view {
+  font-size: 0.8rem;
+  text-indent: 2rem;
+}
+
+.longform .suggestion-item.is-selected {
+  background-color: var(--text-accent);
+}
+
+.longform-leaf {
+  --default-font: Baskerville;
+  font-family: Baskerville;
+  color: silver;
+}
+
+.longform-leaf .CodeMirror {
+  max-width: 600px !important;
+}
+
+.longform-leaf .markdown-source-view {
+  font-size: 0.8rem;
+  text-indent: 1rem;
+}
+
+.longform-leaf .suggestion-item.is-selected {
+  background-color: var(--text-accent);
+}
+
+.longform-leaf .view-header {
+  background-color: white;
+}
+
+.longform-leaf {
+	text-indent: 1rem !important;
+}

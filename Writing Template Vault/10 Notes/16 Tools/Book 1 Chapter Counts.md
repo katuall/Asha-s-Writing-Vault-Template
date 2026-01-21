@@ -1,0 +1,12 @@
+---
+
+excel-pro-plugin: parsed
+
+---
+```sheet
+{"id":"-tyWTF","sheetOrder":["DsZV-HAPaoCVXZqGH4v6i","2oKeU1SXPrcFfd-R6gp4t"],"name":"10 Notes/16 Tools/Book 1 Chapter Counts.md","appVersion":"0.15.0","locale":"enUS","styles":{},"sheets":{"DsZV-HAPaoCVXZqGH4v6i":{"id":"DsZV-HAPaoCVXZqGH4v6i","name":"Count List","tabColor":"","hidden":0,"rowCount":1000,"columnCount":20,"zoomRatio":1,"freeze":{"xSplit":0,"ySplit":0,"startRow":-1,"startColumn":-1},"scrollTop":0,"scrollLeft":0,"defaultColumnWidth":88,"defaultRowHeight":24,"mergeData":[],"cellData":{"0":{"0":{"v":"Chapter","t":1},"1":{"v":"Word Count","t":1}},"1":{"0":{"v":"","t":1},"1":{"v":"","t":1}},"2":{"0":{"v":"","t":1},"1":{"v":"","t":1}},"3":{"0":{"v":"","t":1}},"4":{"0":{"v":"","t":1}}},"rowData":{},"columnData":{},"showGridlines":1,"rowHeader":{"width":46,"hidden":0},"columnHeader":{"height":20,"hidden":0},"rightToLeft":0},"2oKeU1SXPrcFfd-R6gp4t":{"id":"2oKeU1SXPrcFfd-R6gp4t","name":"Count Figures","tabColor":"","hidden":0,"rowCount":1000,"columnCount":20,"zoomRatio":1,"scrollTop":0,"scrollLeft":0,"defaultColumnWidth":88,"defaultRowHeight":24,"showGridlines":1,"rightToLeft":0,"freeze":{"xSplit":0,"ySplit":0,"startRow":-1,"startColumn":-1},"rowHeader":{"width":46,"hidden":0},"columnHeader":{"height":20,"hidden":0},"mergeData":[],"cellData":{"0":{"0":{"v":"Chapter ","t":1},"1":{"v":"Scene ","t":1},"2":{"v":"Word Count","t":1}}},"rowData":{},"columnData":{}}},"resources":[{"name":"SHEET_UNIVER_THREAD_COMMENT_PLUGIN","data":"{}"},{"name":"SHEET_RANGE_PROTECTION_PLUGIN","data":""},{"name":"SHEET_AuthzIoMockService_PLUGIN","data":"{}"},{"name":"SHEET_WORKSHEET_PROTECTION_PLUGIN","data":"{}"},{"name":"SHEET_WORKSHEET_PROTECTION_POINT_PLUGIN","data":"{}"},{"name":"SHEET_DRAWING_PLUGIN","data":"{}"},{"name":"SHEET_HYPER_LINK_PLUGIN","data":"{\"DsZV-HAPaoCVXZqGH4v6i\":[],\"2oKeU1SXPrcFfd-R6gp4t\":[]}"},{"name":"SHEET_CONDITIONAL_FORMATTING_PLUGIN","data":""},{"name":"SHEET_OUTGOING_LINK_PLUGIN","data":"{\"DsZV-HAPaoCVXZqGH4v6i\":[],\"2oKeU1SXPrcFfd-R6gp4t\":[]}"},{"name":"SHEET_NOTE_PLUGIN","data":"{}"},{"name":"SHEET_DEFINED_NAME_PLUGIN","data":"{}"},{"name":"SHEET_RANGE_THEME_MODEL_PLUGIN","data":"{}"},{"name":"SHEET_DATA_VALIDATION_PLUGIN","data":"{\"2oKeU1SXPrcFfd-R6gp4t\":[],\"DsZV-HAPaoCVXZqGH4v6i\":[]}"},{"name":"SHEET_FILTER_PLUGIN","data":"{}"},{"name":"SHEET_TABLE_PLUGIN","data":"{}"}]}
+```
+
+```multiSheet
+{"tabs":[{"key":"sheet","type":"sheet","label":"Sheet"}],"defaultActiveKey":"sheet"}
+```

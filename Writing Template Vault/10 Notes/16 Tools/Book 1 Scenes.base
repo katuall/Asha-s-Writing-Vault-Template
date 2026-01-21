@@ -1,0 +1,28 @@
+filters:
+  and:
+    - Book == "Book 1"
+    - Type == "Scene"
+    - Active == true
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - Book == "Book 1"
+        - Type == "Scene"
+        - Active == true
+    groupBy:
+      property: Chapter
+      direction: ASC
+    order:
+      - file.name
+      - Book
+      - Chapter
+      - Number
+      - WordCount
+      - Complete
+    sort:
+      - property: Chapter
+        direction: ASC
+      - property: Number
+        direction: ASC
